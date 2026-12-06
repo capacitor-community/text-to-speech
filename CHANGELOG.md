@@ -2,6 +2,17 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [9.0.0](https://github.com/capacitor-community/text-to-speech/compare/v8.0.2...v9.0.0) (2026-12-06)
+
+
+### ⚠ BREAKING CHANGES
+
+* update to Capacitor 9 ([#167](https://github.com/capacitor-community/text-to-speech/issues/167))
+
+### Features
+
+* update to Capacitor 9 ([#167](https://github.com/capacitor-community/text-to-speech/issues/167)) ([fbaf77d](https://github.com/capacitor-community/text-to-speech/commit/fbaf77dc679ff19232d24841768d1f76a68b4a45))
+
 ## [8.0.2](https://github.com/capacitor-community/text-to-speech/compare/v8.0.1...v8.0.2) (2026-06-15)
 
 
