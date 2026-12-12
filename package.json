@@ -51,7 +51,6 @@
     "android/proguard-rules.pro",
     "dist/",
     "ios/Sources",
-    "ios/Tests",
     "Package.swift",
     "CapacitorCommunityTextToSpeech.podspec"
   ],

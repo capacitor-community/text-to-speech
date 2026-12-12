@@ -18,10 +18,6 @@ let package = Package(
             dependencies: [
                 .product(name: "Capacitor", package: "capacitor")
             ],
-            path: "ios/Sources/TextToSpeechPlugin"),
-        .testTarget(
-            name: "TextToSpeechPluginTests",
-            dependencies: ["TextToSpeechPlugin"],
-            path: "ios/Tests/TextToSpeechPluginTests")
+            path: "ios/Sources/TextToSpeechPlugin")
     ]
 )
