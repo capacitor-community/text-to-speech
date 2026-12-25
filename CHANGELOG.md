@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [9.0.1](https://github.com/capacitor-community/text-to-speech/compare/v9.0.0...v9.0.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* **android:** release destroyed Activities ([#172](https://github.com/capacitor-community/text-to-speech/issues/172)) ([c289e4f](https://github.com/capacitor-community/text-to-speech/commit/c289e4f4541b1629d95429d6fc78f1eb1f78ba0f))
+
 ## [9.0.0](https://github.com/capacitor-community/text-to-speech/compare/v8.0.2...v9.0.0) (2026-12-12)
 
 
