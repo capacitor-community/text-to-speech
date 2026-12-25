@@ -29,9 +29,10 @@ public class TextToSpeech implements android.speech.tts.TextToSpeech.OnInitListe
     private Map<String, SpeakResultCallback> requests = new HashMap();
 
     TextToSpeech(Context context) {
-        this.context = context;
+        // The framework can keep the engine (and its context) in memory after shutdown(), so never hand it the Activity.
+        this.context = context.getApplicationContext();
         try {
-            tts = new android.speech.tts.TextToSpeech(context, this);
+            tts = new android.speech.tts.TextToSpeech(this.context, this);
             tts.setOnUtteranceProgressListener(
                 new UtteranceProgressListener() {
                     @Override
@@ -196,7 +197,8 @@ public class TextToSpeech implements android.speech.tts.TextToSpeech.OnInitListe
         if (tts == null) {
             return;
         }
-        tts.stop();
+        // Also clears the pending requests, whose callbacks reference the plugin and its Activity.
+        stop();
         tts.shutdown();
     }
 
